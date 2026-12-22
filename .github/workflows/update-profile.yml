@@ -1,0 +1,57 @@
+name: Refresh GitHub Profile
+
+on:
+  push:
+    paths:
+      - "profile.config.json"
+      - "requirements.txt"
+      - "scripts/**"
+      - ".github/workflows/update-profile.yml"
+  schedule:
+    - cron: "23 3 * * *" # Daily at 08:53 IST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-readme-refresh
+  cancel-in-progress: true
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Fetch real GitHub profile data
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/fetch_github.py
+
+      - name: Build README and SVG dashboard
+        run: python scripts/build_assets.py
+
+      - name: Commit refreshed profile
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets data
+          if git diff --cached --quiet; then
+            echo "Profile is already up to date."
+          else
+            git commit -m "chore: refresh GitHub profile dashboard"
+            git push
+          fi
