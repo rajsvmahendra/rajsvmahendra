@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="430" viewBox="0 0 860 430" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif">
+<defs><radialGradient id="selglow" cx="0.78" cy="-0.4" r="0.9"><stop offset="0" stop-color="#14b8a6" stop-opacity="0.16"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient></defs>
+
+<style>
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+  .in { opacity: 1; animation: fadeUp 0.55s cubic-bezier(.2,.8,.2,1) backwards; }
+  @media (prefers-reduced-motion: reduce) { .in { animation: none !important; opacity: 1 !important; } }
+</style>
+<rect width="860" height="430" rx="14" fill="#070d0c"/><rect width="860" height="430" rx="14" fill="url(#selglow)"/>
+<g class="in" style="animation-delay:0.12s">
+            <rect x="24.0" y="18" width="261.3" height="184" rx="14" fill="#0c1613" stroke="#1c3530"/>
+            <text x="40.0" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="800" fill="#58a6ff">ExitSense</text>
+            <circle cx="43.0" cy="85" r="4.5" fill="#a97bff"/>
+            <text x="55.0" y="89" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#c9dcd5">Kotlin</text>
+            <text x="40.0" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10.5" fill="#a8bdb4">No public description has been</text><text x="40.0" y="119" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10.5" fill="#a8bdb4">set.</text>
+            <line x1="40.0" y1="172" x2="269.3333333333333" y2="172" stroke="#1c3530"/>
+            <text x="40.0" y="191" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#fbbf24">★ 0 · 0 forks</text>
+            <text x="269.3333333333333" y="191" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="9" fill="#7c8f87">19 days ago</text>
+        </g><g class="in" style="animation-delay:0.18s">
+            <rect x="299.3" y="18" width="261.3" height="184" rx="14" fill="#0c1613" stroke="#1c3530"/>
+            <text x="315.3333333333333" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="800" fill="#58a6ff">ExitSense AI</text>
+            <circle cx="318.3333333333333" cy="85" r="4.5" fill="#a97bff"/>
+            <text x="330.3333333333333" y="89" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#c9dcd5">Kotlin</text>
+            <text x="315.3333333333333" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10.5" fill="#a8bdb4">No public description has been</text><text x="315.3333333333333" y="119" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10.5" fill="#a8bdb4">set.</text>
+            <line x1="315.3333333333333" y1="172" x2="544.6666666666666" y2="172" stroke="#1c3530"/>
+            <text x="315.3333333333333" y="191" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#fbbf24">★ 0 · 0 forks</text>
+            <text x="544.6666666666666" y="191" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="9" fill="#7c8f87">4 months ago</text>
+        </g><g class="in" style="animation-delay:0.24s">
+            <rect x="574.7" y="18" width="261.3" height="184" rx="14" fill="#0c1613" stroke="#1c3530"/>
+            <text x="590.6666666666666" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="800" fill="#58a6ff">verdict</text>
+            <circle cx="593.6666666666666" cy="85" r="4.5" fill="#58a6ff"/>
+            <text x="605.6666666666666" y="89" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#c9dcd5">TypeScript</text>
+            <text x="590.6666666666666" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10.5" fill="#a8bdb4">Multi-Agent AI Investment Research</text><text x="590.6666666666666" y="119" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10.5" fill="#a8bdb4">&amp; Decision Engine</text>
+            <line x1="590.6666666666666" y1="172" x2="820.0" y2="172" stroke="#1c3530"/>
+            <text x="590.6666666666666" y="191" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#fbbf24">★ 0 · 0 forks</text>
+            <text x="820.0" y="191" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="9" fill="#7c8f87">6 months ago</text>
+        </g><g class="in" style="animation-delay:0.30s">
+            <rect x="24.0" y="216" width="261.3" height="184" rx="14" fill="#0c1613" stroke="#1c3530"/>
+            <text x="40.0" y="252" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="800" fill="#58a6ff">MailFlow AI</text>
+            <circle cx="43.0" cy="283" r="4.5" fill="#f1e05a"/>
+            <text x="55.0" y="287" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#c9dcd5">JavaScript</text>
+            <text x="40.0" y="302" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10.5" fill="#a8bdb4">The ultimate AI sidekick for your</text><text x="40.0" y="317" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10.5" fill="#a8bdb4">inbox. Craft perfectly toned,</text><text x="40.0" y="332" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10.5" fill="#a8bdb4">professional messages for every…</text>
+            <line x1="40.0" y1="370" x2="269.3333333333333" y2="370" stroke="#1c3530"/>
+            <text x="40.0" y="389" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#fbbf24">★ 0 · 1 forks</text>
+            <text x="269.3333333333333" y="389" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="9" fill="#7c8f87">5 months ago</text>
+        </g><g class="in" style="animation-delay:0.36s">
+            <rect x="299.3" y="216" width="261.3" height="184" rx="14" fill="#0c1613" stroke="#1c3530"/>
+            <text x="315.3333333333333" y="252" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="800" fill="#58a6ff">India QSR Insights 2025</text>
+            <circle cx="318.3333333333333" cy="283" r="4.5" fill="#2dd4bf"/>
+            <text x="330.3333333333333" y="287" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#c9dcd5">No language</text>
+            <text x="315.3333333333333" y="302" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10.5" fill="#a8bdb4">An analytical Power BI project</text><text x="315.3333333333333" y="317" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10.5" fill="#a8bdb4">revealing growth, nutrition</text><text x="315.3333333333333" y="332" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10.5" fill="#a8bdb4">reality &amp; customer behavior…</text>
+            <line x1="315.3333333333333" y1="370" x2="544.6666666666666" y2="370" stroke="#1c3530"/>
+            <text x="315.3333333333333" y="389" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#fbbf24">★ 3 · 0 forks</text>
+            <text x="544.6666666666666" y="389" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="9" fill="#7c8f87">1 year ago</text>
+        </g><g class="in" style="animation-delay:0.42s">
+            <rect x="574.7" y="216" width="261.3" height="184" rx="14" fill="#0c1613" stroke="#1c3530"/>
+            <text x="590.6666666666666" y="252" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="800" fill="#58a6ff">Senseable AI</text>
+            <circle cx="593.6666666666666" cy="283" r="4.5" fill="#2dd4bf"/>
+            <text x="605.6666666666666" y="287" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#c9dcd5">No language</text>
+            <text x="590.6666666666666" y="302" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10.5" fill="#a8bdb4">Voice-based AI assistant to help</text><text x="590.6666666666666" y="317" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10.5" fill="#a8bdb4">visually impaired individuals read</text><text x="590.6666666666666" y="332" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10.5" fill="#a8bdb4">text and understand surroundings…</text>
+            <line x1="590.6666666666666" y1="370" x2="820.0" y2="370" stroke="#1c3530"/>
+            <text x="590.6666666666666" y="389" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#fbbf24">★ 0 · 0 forks</text>
+            <text x="820.0" y="389" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="9" fill="#7c8f87">11 months ago</text>
+        </g>
+</svg>

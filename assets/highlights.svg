@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="168" viewBox="0 0 860 168" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif">
+<defs>
+  <linearGradient id="hlbg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0b2b25"/><stop offset="0.55" stop-color="#0a1f1b"/><stop offset="1" stop-color="#0d1a17"/>
+  </linearGradient>
+  <radialGradient id="hlglow" cx="0.5" cy="-0.3" r="0.95">
+    <stop offset="0" stop-color="#14b8a6" stop-opacity="0.34"/><stop offset="0.5" stop-color="#0d9488" stop-opacity="0.13"/><stop offset="1" stop-color="#000" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+
+<style>
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+  .in { opacity: 1; animation: fadeUp 0.55s cubic-bezier(.2,.8,.2,1) backwards; }
+  @media (prefers-reduced-motion: reduce) { .in { animation: none !important; opacity: 1 !important; } }
+</style>
+<rect width="860" height="168" rx="16" fill="url(#hlbg)"/>
+<rect width="860" height="168" rx="16" fill="url(#hlglow)"/>
+<rect x="0.75" y="0.75" width="858.5" height="166.5" rx="15" fill="none" stroke="#2dd4bf" stroke-opacity="0.38" stroke-width="1.3"/>
+<text x="26" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="3" fill="#2dd4bf">HIGHLIGHTS</text>
+<text x="834" y="30" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#39bfa8">&gt; highlights.scan</text>
+<g class="in" style="animation-delay:0.20s">
+            <rect x="39.0" y="48" width="250" height="104" rx="12" fill="#102e27" stroke="#16332c"/>
+            <rect x="39.0" y="62" width="3.5" height="76" rx="1.75" fill="#2dd4bf"/>
+            <text x="57.0" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="2.4" fill="#2dd4bf">TOP LANGUAGES</text>
+            <text x="57.0" y="109" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#f2fbf8">Kotlin · JavaScript · CSS</text>
+            <text x="57.0" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10.5" fill="#8ba39b">Detected from repository language…</text>
+        </g><g class="in" style="animation-delay:0.32s">
+            <rect x="305.0" y="48" width="250" height="104" rx="12" fill="#0e2a24" stroke="#16332c"/>
+            <rect x="305.0" y="62" width="3.5" height="76" rx="1.75" fill="#34d399"/>
+            <text x="323.0" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="2.4" fill="#34d399">LATEST UPDATE</text>
+            <text x="323.0" y="109" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#f2fbf8">rajsvmahendra</text>
+            <text x="323.0" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10.5" fill="#8ba39b">Last pushed · today</text>
+        </g><g class="in" style="animation-delay:0.44s">
+            <rect x="571.0" y="48" width="250" height="104" rx="12" fill="#10242b" stroke="#16332c"/>
+            <rect x="571.0" y="62" width="3.5" height="76" rx="1.75" fill="#22d3ee"/>
+            <text x="589.0" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="2.4" fill="#22d3ee">PUBLIC SIGNAL</text>
+            <text x="589.0" y="109" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#f2fbf8">4 stars · 3 forks</text>
+            <text x="589.0" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10.5" fill="#8ba39b">From GitHub&apos;s public calendar</text>
+        </g>
+</svg>
