@@ -27,7 +27,7 @@ I’m a Computer Science undergraduate at **Lovely Professional University** · 
 <details>
 <summary>Recently pushed repositories</summary>
 
-- [rajsvmahendra](https://github.com/rajsvmahendra/rajsvmahendra) — No public description has been set. *(pushed 2026-12-22)*
+- [rajsvmahendra](https://github.com/rajsvmahendra/rajsvmahendra) — No public description has been set. *(pushed 2026-12-23)*
 - [ExitSense](https://github.com/rajsvmahendra/ExitSense) — No public description has been set. *(pushed 2026-12-03)*
 - [ProductCare](https://github.com/rajsvmahendra/ProductCare) — A web-based application that allows customers to manage product warranties, submit service requests, and track their status. *(pushed 2026-11-26)*
 </details>
@@ -71,5 +71,5 @@ I’m a Computer Science undergraduate at **Lovely Professional University** · 
     <a href="mailto:rajasvmahendra@gmail.com">Email</a> ·
     <a href="https://drive.google.com/file/d/1oe9InE-HzvrlO3rhL84dvqKsIL1WR8R6/view?usp=sharing">Resume</a>
   </p>
-  <sub>Generated from public GitHub data · Last data refresh: 2026-12-23T10:29:45Z</sub>
+  <sub>Generated from public GitHub data · Last data refresh: 2026-12-24T10:42:44Z</sub>
 </div>
