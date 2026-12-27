@@ -1,12 +1,12 @@
 {
   "username": "rajsvmahendra",
-  "fetched_at": "2026-12-26T10:21:54Z",
+  "fetched_at": "2026-12-27T10:32:00Z",
   "range": {
-    "start": "2025-12-21",
-    "end": "2026-12-26"
+    "start": "2025-12-28",
+    "end": "2026-12-27"
   },
-  "total": 196,
-  "active_days": 47,
+  "total": 194,
+  "active_days": 46,
   "current_streak": 0,
   "longest_streak": 3,
   "best_day": {
@@ -14,34 +14,6 @@
     "count": 19
   },
   "days": [
-    {
-      "date": "2025-12-21",
-      "count": 0
-    },
-    {
-      "date": "2025-12-22",
-      "count": 0
-    },
-    {
-      "date": "2025-12-23",
-      "count": 0
-    },
-    {
-      "date": "2025-12-24",
-      "count": 0
-    },
-    {
-      "date": "2025-12-25",
-      "count": 2
-    },
-    {
-      "date": "2025-12-26",
-      "count": 0
-    },
-    {
-      "date": "2025-12-27",
-      "count": 0
-    },
     {
       "date": "2025-12-28",
       "count": 0
@@ -1496,6 +1468,10 @@
     },
     {
       "date": "2026-12-26",
+      "count": 0
+    },
+    {
+      "date": "2026-12-27",
       "count": 0
     }
   ]
